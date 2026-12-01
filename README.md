@@ -176,7 +176,7 @@ We highly appreciate you sending us a postcard from your hometown, mentioning wh
 Currently this package does not offer an API, if you need that take a look at [this package](https://github.com/LKDevelopment/laravel-uptime-monitor-api).
 
 ## Documentation
-You'll find the documentation on [https://docs.spatie.be/laravel-uptime-monitor]. It includes detailed info on how to install and use the package.
+You'll find the documentation on [https://spatie.be/docs/laravel-uptime-monitor]. It includes detailed info on how to install and use the package.
 
 Find yourself stuck using the package? Found a bug? Do you have general questions or suggestions for improving the uptime monitor? Feel free to [create an issue on GitHub](https://github.com/spatie/laravel-uptime-monitor/issues), we'll try to address it as soon as possible.
 
@@ -209,4 +209,4 @@ If you've found a bug regarding security please mail [security@spatie.be](mailto
 
 The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
 
-[https://docs.spatie.be/laravel-uptime-monitor]: https://docs.spatie.be/laravel-uptime-monitor/v3
+[https://spatie.be/docs/laravel-uptime-monitor]: https://spatie.be/docs/laravel-uptime-monitor/v3
